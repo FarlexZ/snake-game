@@ -1,0 +1,5 @@
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+CELL_SIZE = 20
+SNAKE_SPEED = 10      # шагов в секунду
+COLOR_BG = (51, 51, 51)
